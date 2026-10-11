@@ -1,14 +1,10 @@
-export type Skill = {
-  id: number
-  label: string
+function SkillsPage() {
+  return (
+    <main>
+      <h1>My Skills</h1>
+      <p>HTML, CSS, JavaScript, React, TypeScript</p>
+    </main>
+  )
 }
 
-type SkillBadgeProps = {
-  skill: Skill
-}
-
-function SkillBadge({ skill }: SkillBadgeProps) {
-  return <span className="skill-badge">{skill.label}</span>
-}
-
-export default SkillBadge
+export default SkillsPage
