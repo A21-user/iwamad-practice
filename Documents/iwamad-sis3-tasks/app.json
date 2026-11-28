@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Task Manager",
+    "slug": "iwamad-sis3-tasks",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "iwamad-sis3-tasks",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "baseUrl": "/iwamad-sis3-tasks"
+    }
+  }
+}
