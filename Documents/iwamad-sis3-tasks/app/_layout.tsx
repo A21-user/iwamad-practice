@@ -7,19 +7,26 @@ export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <TasksProvider>
-        <Stack>
+        <Stack
+          screenOptions={{
+            headerTransparent: false,
+          }}
+        >
           <Stack.Screen
             name="index"
             options={{ title: 'My Tasks' }}
           />
+
           <Stack.Screen
             name="new"
             options={{ title: 'New Task' }}
           />
+
           <Stack.Screen
             name="tasks/[id]"
             options={{ title: 'Task Details' }}
           />
+
           <Stack.Screen
             name="+not-found"
             options={{ title: 'Page not found' }}

@@ -1,11 +1,11 @@
 
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import {
   FlatList,
   Pressable,
   StyleSheet,
   Text,
-  View,
 } from 'react-native';
 import Animated, {
   FadeIn,
@@ -18,9 +18,10 @@ export default function TasksScreen() {
   const { tasks, deleteTask } = useTasks();
 
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>My Tasks</Text>
-
+    <SafeAreaView
+      style={styles.container}
+      edges={['bottom']}
+    >
       <Text style={styles.subtitle}>
         Total tasks: {tasks.length}
       </Text>
@@ -72,7 +73,7 @@ export default function TasksScreen() {
           </Text>
         }
       />
-    </View>
+    </SafeAreaView>
   );
 }
 
@@ -81,12 +82,6 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: 20,
     backgroundColor: '#f8fafc',
-  },
-  title: {
-    fontSize: 30,
-    fontWeight: 'bold',
-    marginBottom: 8,
-    color: '#1e293b',
   },
   subtitle: {
     fontSize: 16,
